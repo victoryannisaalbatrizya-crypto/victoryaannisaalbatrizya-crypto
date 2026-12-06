@@ -25,8 +25,7 @@ I'm a university student starting my journey in technology, programming, and dig
 - Digital Literacy
 
 ## 🌐 Connect With Me
-- LinkedIn: [Profil publik dan URL
-www.linkedin.com/in/victory-annisa-a9565632a]
+- LinkedIn: [www.linkedin.com/in/victory-annisa-a9565632a]
 
 ---
 
